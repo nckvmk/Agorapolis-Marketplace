@@ -1,0 +1,5 @@
+username,passwordHash,salt,email,firstName,lastName,role,security question,suspended
+manager,dhg3F0ggD3+fYNcC49SxQf4Nf/LioZGxkIjZpmA7Q5o=,5Www8D+C7sN80zt1AmQSkw==,evagianou@agorapolis.net,Evgenia,Vagianou,2,white,false
+employee1,ecHmUWZ6Qhx3S3wke68llfqGCYjsOS+Vz7nO/Qu+oz0=,wGeOddFmIhsnFihaCNLjVg==,mseferlis@agorapolis.net,Markos,Seferlis,1,white,false
+nckvmk,zbQwW/7FrdO4fZZxu7KyD/3RktBhZmuDoSVYoIbkAUQ=,KFfectEQgV8ymF8AUBWfeg==,nikolaslgkl@gmail.com,Nikos,Vamvakas,0,blue,false
+georg,iR3P56SbOJ5vjXqmDT21yyCAdOh704XP2Eoo8tWMWW4=,IXeuuDLx0R6uJEZq9IhWKw==,georg@outlook.com,George,Vamvaaks,0,blue,false

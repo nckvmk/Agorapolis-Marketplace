@@ -1,0 +1,8 @@
+username,addressType,street,apartment,city,region,postalCode,country,telephone
+nckvmk,SHIPPING,"Pindou",31,"Elefsina","Attiki",19200,"Greece",6981053199
+nckvmk,SHIPPING,"Pindou",31,"Elefsina","Attiki",19200,"Greece",6981053199
+nckvmk,BILLING,"Mpoumpoulinas",45,"Kalamata","Messinia",24131,"Greece",6981053199
+georg,SHIPPING,"Pindou",31,"Eleusis","Attiki",19200,"Greece",698456830
+georg,SHIPPING,"Pindou",31,"Eleusis","Attiki",19200,"Greece",6978054122
+georg,SHIPPING,"Evripidou",32,"Athens","Attiki",11367,"Greece",6987543212
+georg,SHIPPING,"dfsdfsd",45,"dfsfsf","sdfsdf",65676,"dsfsdsdf",54654768
